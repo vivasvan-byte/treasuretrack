@@ -1,0 +1,10 @@
+{
+  "name": "TreasureTrack",
+  "short_name": "TreasureTrack",
+  "description": "Offline-capable treasure clue & location map finder.",
+  "start_url": "/treasuretrack/",
+  "scope": "/treasuretrack/",
+  "display": "standalone",
+  "background_color": "#101010",
+  "theme_color": "#101010"
+}

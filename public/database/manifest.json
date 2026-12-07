@@ -1,0 +1,3167 @@
+{
+  "version": 1,
+  "generated_at": "2026-12-07T05:52:04.687262+00:00",
+  "total_entries": 316,
+  "entries": [
+    {
+      "id": "0001",
+      "source_file": "Screenshot 2026-12-07 093717.png",
+      "clue": "clues/0001.webp",
+      "map": "maps/0001.webp",
+      "clue_width": 372,
+      "clue_height": 424,
+      "map_width": 441,
+      "map_height": 347
+    },
+    {
+      "id": "0002",
+      "source_file": "Screenshot 2026-12-07 093734.png",
+      "clue": "clues/0002.webp",
+      "map": "maps/0002.webp",
+      "clue_width": 382,
+      "clue_height": 431,
+      "map_width": 433,
+      "map_height": 408
+    },
+    {
+      "id": "0003",
+      "source_file": "Screenshot 2026-12-07 093742.png",
+      "clue": "clues/0003.webp",
+      "map": "maps/0003.webp",
+      "clue_width": 345,
+      "clue_height": 414,
+      "map_width": 433,
+      "map_height": 417
+    },
+    {
+      "id": "0004",
+      "source_file": "Screenshot 2026-12-07 093752.png",
+      "clue": "clues/0004.webp",
+      "map": "maps/0004.webp",
+      "clue_width": 354,
+      "clue_height": 424,
+      "map_width": 444,
+      "map_height": 351
+    },
+    {
+      "id": "0005",
+      "source_file": "Screenshot 2026-12-07 093758.png",
+      "clue": "clues/0005.webp",
+      "map": "maps/0005.webp",
+      "clue_width": 381,
+      "clue_height": 418,
+      "map_width": 433,
+      "map_height": 414
+    },
+    {
+      "id": "0006",
+      "source_file": "Screenshot 2026-12-07 093806.png",
+      "clue": "clues/0006.webp",
+      "map": "maps/0006.webp",
+      "clue_width": 366,
+      "clue_height": 417,
+      "map_width": 449,
+      "map_height": 403
+    },
+    {
+      "id": "0007",
+      "source_file": "Screenshot 2026-12-07 093812.png",
+      "clue": "clues/0007.webp",
+      "map": "maps/0007.webp",
+      "clue_width": 375,
+      "clue_height": 432,
+      "map_width": 388,
+      "map_height": 297
+    },
+    {
+      "id": "0008",
+      "source_file": "Screenshot 2026-12-07 093825.png",
+      "clue": "clues/0008.webp",
+      "map": "maps/0008.webp",
+      "clue_width": 381,
+      "clue_height": 408,
+      "map_width": 441,
+      "map_height": 382
+    },
+    {
+      "id": "0009",
+      "source_file": "Screenshot 2026-12-07 093832.png",
+      "clue": "clues/0009.webp",
+      "map": "maps/0009.webp",
+      "clue_width": 387,
+      "clue_height": 432,
+      "map_width": 444,
+      "map_height": 333
+    },
+    {
+      "id": "0010",
+      "source_file": "Screenshot 2026-12-07 093838.png",
+      "clue": "clues/0010.webp",
+      "map": "maps/0010.webp",
+      "clue_width": 372,
+      "clue_height": 414,
+      "map_width": 445,
+      "map_height": 424
+    },
+    {
+      "id": "0011",
+      "source_file": "Screenshot 2026-12-07 093846.png",
+      "clue": "clues/0011.webp",
+      "map": "maps/0011.webp",
+      "clue_width": 428,
+      "clue_height": 386,
+      "map_width": 441,
+      "map_height": 309
+    },
+    {
+      "id": "0012",
+      "source_file": "Screenshot 2026-12-07 093857.png",
+      "clue": "clues/0012.webp",
+      "map": "maps/0012.webp",
+      "clue_width": 381,
+      "clue_height": 442,
+      "map_width": 452,
+      "map_height": 397
+    },
+    {
+      "id": "0013",
+      "source_file": "Screenshot 2026-12-07 093904.png",
+      "clue": "clues/0013.webp",
+      "map": "maps/0013.webp",
+      "clue_width": 366,
+      "clue_height": 425,
+      "map_width": 452,
+      "map_height": 398
+    },
+    {
+      "id": "0014",
+      "source_file": "Screenshot 2026-12-07 093911.png",
+      "clue": "clues/0014.webp",
+      "map": "maps/0014.webp",
+      "clue_width": 375,
+      "clue_height": 443,
+      "map_width": 453,
+      "map_height": 365
+    },
+    {
+      "id": "0015",
+      "source_file": "Screenshot 2026-12-07 093920.png",
+      "clue": "clues/0015.webp",
+      "map": "maps/0015.webp",
+      "clue_width": 375,
+      "clue_height": 434,
+      "map_width": 444,
+      "map_height": 365
+    },
+    {
+      "id": "0016",
+      "source_file": "Screenshot 2026-12-07 093929.png",
+      "clue": "clues/0016.webp",
+      "map": "maps/0016.webp",
+      "clue_width": 427,
+      "clue_height": 417,
+      "map_width": 433,
+      "map_height": 408
+    },
+    {
+      "id": "0017",
+      "source_file": "Screenshot 2026-12-07 093938.png",
+      "clue": "clues/0017.webp",
+      "map": "maps/0017.webp",
+      "clue_width": 366,
+      "clue_height": 425,
+      "map_width": 420,
+      "map_height": 399
+    },
+    {
+      "id": "0018",
+      "source_file": "Screenshot 2026-12-07 093945.png",
+      "clue": "clues/0018.webp",
+      "map": "maps/0018.webp",
+      "clue_width": 372,
+      "clue_height": 414,
+      "map_width": 420,
+      "map_height": 321
+    },
+    {
+      "id": "0019",
+      "source_file": "Screenshot 2026-12-07 093951.png",
+      "clue": "clues/0019.webp",
+      "map": "maps/0019.webp",
+      "clue_width": 366,
+      "clue_height": 424,
+      "map_width": 428,
+      "map_height": 332
+    },
+    {
+      "id": "0020",
+      "source_file": "Screenshot 2026-12-07 094000.png",
+      "clue": "clues/0020.webp",
+      "map": "maps/0020.webp",
+      "clue_width": 401,
+      "clue_height": 424,
+      "map_width": 428,
+      "map_height": 408
+    },
+    {
+      "id": "0021",
+      "source_file": "Screenshot 2026-12-07 094006.png",
+      "clue": "clues/0021.webp",
+      "map": "maps/0021.webp",
+      "clue_width": 387,
+      "clue_height": 442,
+      "map_width": 453,
+      "map_height": 362
+    },
+    {
+      "id": "0022",
+      "source_file": "Screenshot 2026-12-07 094013.png",
+      "clue": "clues/0022.webp",
+      "map": "maps/0022.webp",
+      "clue_width": 427,
+      "clue_height": 389,
+      "map_width": 411,
+      "map_height": 399
+    },
+    {
+      "id": "0023",
+      "source_file": "Screenshot 2026-12-07 094019.png",
+      "clue": "clues/0023.webp",
+      "map": "maps/0023.webp",
+      "clue_width": 372,
+      "clue_height": 419,
+      "map_width": 436,
+      "map_height": 363
+    },
+    {
+      "id": "0024",
+      "source_file": "Screenshot 2026-12-07 094030.png",
+      "clue": "clues/0024.webp",
+      "map": "maps/0024.webp",
+      "clue_width": 452,
+      "clue_height": 482,
+      "map_width": 420,
+      "map_height": 403
+    },
+    {
+      "id": "0025",
+      "source_file": "Screenshot 2026-12-07 094036.png",
+      "clue": "clues/0025.webp",
+      "map": "maps/0025.webp",
+      "clue_width": 391,
+      "clue_height": 425,
+      "map_width": 453,
+      "map_height": 369
+    },
+    {
+      "id": "0026",
+      "source_file": "Screenshot 2026-12-07 094041.png",
+      "clue": "clues/0026.webp",
+      "map": "maps/0026.webp",
+      "clue_width": 400,
+      "clue_height": 399,
+      "map_width": 452,
+      "map_height": 372
+    },
+    {
+      "id": "0027",
+      "source_file": "Screenshot 2026-12-07 094047.png",
+      "clue": "clues/0027.webp",
+      "map": "maps/0027.webp",
+      "clue_width": 354,
+      "clue_height": 414,
+      "map_width": 444,
+      "map_height": 301
+    },
+    {
+      "id": "0028",
+      "source_file": "Screenshot 2026-12-07 094055.png",
+      "clue": "clues/0028.webp",
+      "map": "maps/0028.webp",
+      "clue_width": 391,
+      "clue_height": 427,
+      "map_width": 428,
+      "map_height": 373
+    },
+    {
+      "id": "0029",
+      "source_file": "Screenshot 2026-12-07 094101.png",
+      "clue": "clues/0029.webp",
+      "map": "maps/0029.webp",
+      "clue_width": 382,
+      "clue_height": 419,
+      "map_width": 372,
+      "map_height": 425
+    },
+    {
+      "id": "0030",
+      "source_file": "Screenshot 2026-12-07 094106.png",
+      "clue": "clues/0030.webp",
+      "map": "maps/0030.webp",
+      "clue_width": 375,
+      "clue_height": 438,
+      "map_width": 437,
+      "map_height": 361
+    },
+    {
+      "id": "0031",
+      "source_file": "Screenshot 2026-12-07 094111.png",
+      "clue": "clues/0031.webp",
+      "map": "maps/0031.webp",
+      "clue_width": 354,
+      "clue_height": 425,
+      "map_width": 420,
+      "map_height": 351
+    },
+    {
+      "id": "0032",
+      "source_file": "Screenshot 2026-12-07 094120.png",
+      "clue": "clues/0032.webp",
+      "map": "maps/0032.webp",
+      "clue_width": 400,
+      "clue_height": 425,
+      "map_width": 452,
+      "map_height": 297
+    },
+    {
+      "id": "0033",
+      "source_file": "Screenshot 2026-12-07 094126.png",
+      "clue": "clues/0033.webp",
+      "map": "maps/0033.webp",
+      "clue_width": 375,
+      "clue_height": 428,
+      "map_width": 433,
+      "map_height": 339
+    },
+    {
+      "id": "0034",
+      "source_file": "Screenshot 2026-12-07 094132.png",
+      "clue": "clues/0034.webp",
+      "map": "maps/0034.webp",
+      "clue_width": 372,
+      "clue_height": 432,
+      "map_width": 420,
+      "map_height": 301
+    },
+    {
+      "id": "0035",
+      "source_file": "Screenshot 2026-12-07 094138.png",
+      "clue": "clues/0035.webp",
+      "map": "maps/0035.webp",
+      "clue_width": 381,
+      "clue_height": 433,
+      "map_width": 442,
+      "map_height": 417
+    },
+    {
+      "id": "0036",
+      "source_file": "Screenshot 2026-12-07 094147.png",
+      "clue": "clues/0036.webp",
+      "map": "maps/0036.webp",
+      "clue_width": 428,
+      "clue_height": 406,
+      "map_width": 381,
+      "map_height": 425
+    },
+    {
+      "id": "0037",
+      "source_file": "Screenshot 2026-12-07 094152.png",
+      "clue": "clues/0037.webp",
+      "map": "maps/0037.webp",
+      "clue_width": 366,
+      "clue_height": 424,
+      "map_width": 433,
+      "map_height": 385
+    },
+    {
+      "id": "0038",
+      "source_file": "Screenshot 2026-12-07 094158.png",
+      "clue": "clues/0038.webp",
+      "map": "maps/0038.webp",
+      "clue_width": 354,
+      "clue_height": 417,
+      "map_width": 428,
+      "map_height": 381
+    },
+    {
+      "id": "0039",
+      "source_file": "Screenshot 2026-12-07 094204.png",
+      "clue": "clues/0039.webp",
+      "map": "maps/0039.webp",
+      "clue_width": 372,
+      "clue_height": 432,
+      "map_width": 444,
+      "map_height": 369
+    },
+    {
+      "id": "0040",
+      "source_file": "Screenshot 2026-12-07 094213.png",
+      "clue": "clues/0040.webp",
+      "map": "maps/0040.webp",
+      "clue_width": 366,
+      "clue_height": 425,
+      "map_width": 433,
+      "map_height": 386
+    },
+    {
+      "id": "0041",
+      "source_file": "Screenshot 2026-12-07 094219.png",
+      "clue": "clues/0041.webp",
+      "map": "maps/0041.webp",
+      "clue_width": 381,
+      "clue_height": 425,
+      "map_width": 433,
+      "map_height": 408
+    },
+    {
+      "id": "0042",
+      "source_file": "Screenshot 2026-12-07 094225.png",
+      "clue": "clues/0042.webp",
+      "map": "maps/0042.webp",
+      "clue_width": 366,
+      "clue_height": 432,
+      "map_width": 443,
+      "map_height": 393
+    },
+    {
+      "id": "0043",
+      "source_file": "Screenshot 2026-12-07 094231.png",
+      "clue": "clues/0043.webp",
+      "map": "maps/0043.webp",
+      "clue_width": 372,
+      "clue_height": 425,
+      "map_width": 381,
+      "map_height": 424
+    },
+    {
+      "id": "0044",
+      "source_file": "Screenshot 2026-12-07 094238.png",
+      "clue": "clues/0044.webp",
+      "map": "maps/0044.webp",
+      "clue_width": 455,
+      "clue_height": 477,
+      "map_width": 455,
+      "map_height": 477
+    },
+    {
+      "id": "0045",
+      "source_file": "Screenshot 2026-12-07 094245.png",
+      "clue": "clues/0045.webp",
+      "map": "maps/0045.webp",
+      "clue_width": 420,
+      "clue_height": 424,
+      "map_width": 441,
+      "map_height": 386
+    },
+    {
+      "id": "0046",
+      "source_file": "Screenshot 2026-12-07 094251.png",
+      "clue": "clues/0046.webp",
+      "map": "maps/0046.webp",
+      "clue_width": 372,
+      "clue_height": 425,
+      "map_width": 427,
+      "map_height": 351
+    },
+    {
+      "id": "0047",
+      "source_file": "Screenshot 2026-12-07 094256.png",
+      "clue": "clues/0047.webp",
+      "map": "maps/0047.webp",
+      "clue_width": 354,
+      "clue_height": 424,
+      "map_width": 444,
+      "map_height": 404
+    },
+    {
+      "id": "0048",
+      "source_file": "Screenshot 2026-12-07 094306.png",
+      "clue": "clues/0048.webp",
+      "map": "maps/0048.webp",
+      "clue_width": 366,
+      "clue_height": 425,
+      "map_width": 433,
+      "map_height": 418
+    },
+    {
+      "id": "0049",
+      "source_file": "Screenshot 2026-12-07 094312.png",
+      "clue": "clues/0049.webp",
+      "map": "maps/0049.webp",
+      "clue_width": 354,
+      "clue_height": 425,
+      "map_width": 441,
+      "map_height": 385
+    },
+    {
+      "id": "0050",
+      "source_file": "Screenshot 2026-12-07 094319.png",
+      "clue": "clues/0050.webp",
+      "map": "maps/0050.webp",
+      "clue_width": 427,
+      "clue_height": 417,
+      "map_width": 441,
+      "map_height": 399
+    },
+    {
+      "id": "0051",
+      "source_file": "Screenshot 2026-12-07 094324.png",
+      "clue": "clues/0051.webp",
+      "map": "maps/0051.webp",
+      "clue_width": 381,
+      "clue_height": 425,
+      "map_width": 372,
+      "map_height": 424
+    },
+    {
+      "id": "0052",
+      "source_file": "Screenshot 2026-12-07 094331.png",
+      "clue": "clues/0052.webp",
+      "map": "maps/0052.webp",
+      "clue_width": 391,
+      "clue_height": 424,
+      "map_width": 444,
+      "map_height": 399
+    },
+    {
+      "id": "0053",
+      "source_file": "Screenshot 2026-12-07 094336.png",
+      "clue": "clues/0053.webp",
+      "map": "maps/0053.webp",
+      "clue_width": 372,
+      "clue_height": 432,
+      "map_width": 441,
+      "map_height": 404
+    },
+    {
+      "id": "0054",
+      "source_file": "Screenshot 2026-12-07 094342.png",
+      "clue": "clues/0054.webp",
+      "map": "maps/0054.webp",
+      "clue_width": 452,
+      "clue_height": 417,
+      "map_width": 479,
+      "map_height": 424
+    },
+    {
+      "id": "0055",
+      "source_file": "Screenshot 2026-12-07 094348.png",
+      "clue": "clues/0055.webp",
+      "map": "maps/0055.webp",
+      "clue_width": 354,
+      "clue_height": 424,
+      "map_width": 453,
+      "map_height": 309
+    },
+    {
+      "id": "0056",
+      "source_file": "Screenshot 2026-12-07 094358.png",
+      "clue": "clues/0056.webp",
+      "map": "maps/0056.webp",
+      "clue_width": 372,
+      "clue_height": 413,
+      "map_width": 433,
+      "map_height": 418
+    },
+    {
+      "id": "0057",
+      "source_file": "Screenshot 2026-12-07 094403.png",
+      "clue": "clues/0057.webp",
+      "map": "maps/0057.webp",
+      "clue_width": 372,
+      "clue_height": 428,
+      "map_width": 444,
+      "map_height": 395
+    },
+    {
+      "id": "0058",
+      "source_file": "Screenshot 2026-12-07 094408.png",
+      "clue": "clues/0058.webp",
+      "map": "maps/0058.webp",
+      "clue_width": 400,
+      "clue_height": 443,
+      "map_width": 444,
+      "map_height": 417
+    },
+    {
+      "id": "0059",
+      "source_file": "Screenshot 2026-12-07 094414.png",
+      "clue": "clues/0059.webp",
+      "map": "maps/0059.webp",
+      "clue_width": 372,
+      "clue_height": 432,
+      "map_width": 444,
+      "map_height": 363
+    },
+    {
+      "id": "0060",
+      "source_file": "Screenshot 2026-12-07 094421.png",
+      "clue": "clues/0060.webp",
+      "map": "maps/0060.webp",
+      "clue_width": 411,
+      "clue_height": 408,
+      "map_width": 446,
+      "map_height": 417
+    },
+    {
+      "id": "0061",
+      "source_file": "Screenshot 2026-12-07 094426.png",
+      "clue": "clues/0061.webp",
+      "map": "maps/0061.webp",
+      "clue_width": 437,
+      "clue_height": 417,
+      "map_width": 445,
+      "map_height": 393
+    },
+    {
+      "id": "0062",
+      "source_file": "Screenshot 2026-12-07 094431.png",
+      "clue": "clues/0062.webp",
+      "map": "maps/0062.webp",
+      "clue_width": 434,
+      "clue_height": 432,
+      "map_width": 446,
+      "map_height": 427
+    },
+    {
+      "id": "0063",
+      "source_file": "Screenshot 2026-12-07 094437.png",
+      "clue": "clues/0063.webp",
+      "map": "maps/0063.webp",
+      "clue_width": 427,
+      "clue_height": 424,
+      "map_width": 442,
+      "map_height": 427
+    },
+    {
+      "id": "0064",
+      "source_file": "Screenshot 2026-12-07 095627.png",
+      "clue": "clues/0064.webp",
+      "map": "maps/0064.webp",
+      "clue_width": 433,
+      "clue_height": 438,
+      "map_width": 452,
+      "map_height": 375
+    },
+    {
+      "id": "0065",
+      "source_file": "Screenshot 2026-12-07 095633.png",
+      "clue": "clues/0065.webp",
+      "map": "maps/0065.webp",
+      "clue_width": 381,
+      "clue_height": 434,
+      "map_width": 452,
+      "map_height": 438
+    },
+    {
+      "id": "0066",
+      "source_file": "Screenshot 2026-12-07 095640.png",
+      "clue": "clues/0066.webp",
+      "map": "maps/0066.webp",
+      "clue_width": 372,
+      "clue_height": 424,
+      "map_width": 443,
+      "map_height": 380
+    },
+    {
+      "id": "0067",
+      "source_file": "Screenshot 2026-12-07 095645.png",
+      "clue": "clues/0067.webp",
+      "map": "maps/0067.webp",
+      "clue_width": 366,
+      "clue_height": 425,
+      "map_width": 452,
+      "map_height": 438
+    },
+    {
+      "id": "0068",
+      "source_file": "Screenshot 2026-12-07 095653.png",
+      "clue": "clues/0068.webp",
+      "map": "maps/0068.webp",
+      "clue_width": 375,
+      "clue_height": 424,
+      "map_width": 443,
+      "map_height": 393
+    },
+    {
+      "id": "0069",
+      "source_file": "Screenshot 2026-12-07 095659.png",
+      "clue": "clues/0069.webp",
+      "map": "maps/0069.webp",
+      "clue_width": 403,
+      "clue_height": 432,
+      "map_width": 441,
+      "map_height": 393
+    },
+    {
+      "id": "0070",
+      "source_file": "Screenshot 2026-12-07 095704.png",
+      "clue": "clues/0070.webp",
+      "map": "maps/0070.webp",
+      "clue_width": 382,
+      "clue_height": 432,
+      "map_width": 427,
+      "map_height": 404
+    },
+    {
+      "id": "0071",
+      "source_file": "Screenshot 2026-12-07 095710.png",
+      "clue": "clues/0071.webp",
+      "map": "maps/0071.webp",
+      "clue_width": 442,
+      "clue_height": 391,
+      "map_width": 443,
+      "map_height": 398
+    },
+    {
+      "id": "0072",
+      "source_file": "Screenshot 2026-12-07 095717.png",
+      "clue": "clues/0072.webp",
+      "map": "maps/0072.webp",
+      "clue_width": 409,
+      "clue_height": 389,
+      "map_width": 449,
+      "map_height": 419
+    },
+    {
+      "id": "0073",
+      "source_file": "Screenshot 2026-12-07 095721.png",
+      "clue": "clues/0073.webp",
+      "map": "maps/0073.webp",
+      "clue_width": 372,
+      "clue_height": 424,
+      "map_width": 448,
+      "map_height": 374
+    },
+    {
+      "id": "0074",
+      "source_file": "Screenshot 2026-12-07 095727.png",
+      "clue": "clues/0074.webp",
+      "map": "maps/0074.webp",
+      "clue_width": 381,
+      "clue_height": 432,
+      "map_width": 452,
+      "map_height": 394
+    },
+    {
+      "id": "0075",
+      "source_file": "Screenshot 2026-12-07 095734.png",
+      "clue": "clues/0075.webp",
+      "map": "maps/0075.webp",
+      "clue_width": 420,
+      "clue_height": 425,
+      "map_width": 403,
+      "map_height": 399
+    },
+    {
+      "id": "0076",
+      "source_file": "Screenshot 2026-12-07 095742.png",
+      "clue": "clues/0076.webp",
+      "map": "maps/0076.webp",
+      "clue_width": 428,
+      "clue_height": 417,
+      "map_width": 411,
+      "map_height": 417
+    },
+    {
+      "id": "0077",
+      "source_file": "Screenshot 2026-12-07 095747.png",
+      "clue": "clues/0077.webp",
+      "map": "maps/0077.webp",
+      "clue_width": 354,
+      "clue_height": 432,
+      "map_width": 411,
+      "map_height": 417
+    },
+    {
+      "id": "0078",
+      "source_file": "Screenshot 2026-12-07 095753.png",
+      "clue": "clues/0078.webp",
+      "map": "maps/0078.webp",
+      "clue_width": 366,
+      "clue_height": 424,
+      "map_width": 411,
+      "map_height": 432
+    },
+    {
+      "id": "0079",
+      "source_file": "Screenshot 2026-12-07 095759.png",
+      "clue": "clues/0079.webp",
+      "map": "maps/0079.webp",
+      "clue_width": 372,
+      "clue_height": 432,
+      "map_width": 404,
+      "map_height": 432
+    },
+    {
+      "id": "0080",
+      "source_file": "Screenshot 2026-12-07 095805.png",
+      "clue": "clues/0080.webp",
+      "map": "maps/0080.webp",
+      "clue_width": 409,
+      "clue_height": 434,
+      "map_width": 445,
+      "map_height": 339
+    },
+    {
+      "id": "0081",
+      "source_file": "Screenshot 2026-12-07 095810.png",
+      "clue": "clues/0081.webp",
+      "map": "maps/0081.webp",
+      "clue_width": 366,
+      "clue_height": 432,
+      "map_width": 428,
+      "map_height": 408
+    },
+    {
+      "id": "0082",
+      "source_file": "Screenshot 2026-12-07 095815.png",
+      "clue": "clues/0082.webp",
+      "map": "maps/0082.webp",
+      "clue_width": 366,
+      "clue_height": 424,
+      "map_width": 436,
+      "map_height": 438
+    },
+    {
+      "id": "0083",
+      "source_file": "Screenshot 2026-12-07 095821.png",
+      "clue": "clues/0083.webp",
+      "map": "maps/0083.webp",
+      "clue_width": 366,
+      "clue_height": 425,
+      "map_width": 383,
+      "map_height": 447
+    },
+    {
+      "id": "0084",
+      "source_file": "Screenshot 2026-12-07 095829.png",
+      "clue": "clues/0084.webp",
+      "map": "maps/0084.webp",
+      "clue_width": 441,
+      "clue_height": 373,
+      "map_width": 404,
+      "map_height": 432
+    },
+    {
+      "id": "0085",
+      "source_file": "Screenshot 2026-12-07 095833.png",
+      "clue": "clues/0085.webp",
+      "map": "maps/0085.webp",
+      "clue_width": 354,
+      "clue_height": 417,
+      "map_width": 433,
+      "map_height": 417
+    },
+    {
+      "id": "0086",
+      "source_file": "Screenshot 2026-12-07 095840.png",
+      "clue": "clues/0086.webp",
+      "map": "maps/0086.webp",
+      "clue_width": 354,
+      "clue_height": 424,
+      "map_width": 428,
+      "map_height": 348
+    },
+    {
+      "id": "0087",
+      "source_file": "Screenshot 2026-12-07 095845.png",
+      "clue": "clues/0087.webp",
+      "map": "maps/0087.webp",
+      "clue_width": 354,
+      "clue_height": 424,
+      "map_width": 452,
+      "map_height": 296
+    },
+    {
+      "id": "0088",
+      "source_file": "Screenshot 2026-12-07 095854.png",
+      "clue": "clues/0088.webp",
+      "map": "maps/0088.webp",
+      "clue_width": 387,
+      "clue_height": 419,
+      "map_width": 400,
+      "map_height": 408
+    },
+    {
+      "id": "0089",
+      "source_file": "Screenshot 2026-12-07 095859.png",
+      "clue": "clues/0089.webp",
+      "map": "maps/0089.webp",
+      "clue_width": 381,
+      "clue_height": 438,
+      "map_width": 403,
+      "map_height": 413
+    },
+    {
+      "id": "0090",
+      "source_file": "Screenshot 2026-12-07 095904.png",
+      "clue": "clues/0090.webp",
+      "map": "maps/0090.webp",
+      "clue_width": 372,
+      "clue_height": 432,
+      "map_width": 448,
+      "map_height": 428
+    },
+    {
+      "id": "0091",
+      "source_file": "Screenshot 2026-12-07 095910.png",
+      "clue": "clues/0091.webp",
+      "map": "maps/0091.webp",
+      "clue_width": 354,
+      "clue_height": 417,
+      "map_width": 441,
+      "map_height": 390
+    },
+    {
+      "id": "0092",
+      "source_file": "Screenshot 2026-12-07 095919.png",
+      "clue": "clues/0092.webp",
+      "map": "maps/0092.webp",
+      "clue_width": 372,
+      "clue_height": 419,
+      "map_width": 434,
+      "map_height": 403
+    },
+    {
+      "id": "0093",
+      "source_file": "Screenshot 2026-12-07 095926.png",
+      "clue": "clues/0093.webp",
+      "map": "maps/0093.webp",
+      "clue_width": 366,
+      "clue_height": 432,
+      "map_width": 411,
+      "map_height": 425
+    },
+    {
+      "id": "0094",
+      "source_file": "Screenshot 2026-12-07 095932.png",
+      "clue": "clues/0094.webp",
+      "map": "maps/0094.webp",
+      "clue_width": 366,
+      "clue_height": 418,
+      "map_width": 434,
+      "map_height": 414
+    },
+    {
+      "id": "0095",
+      "source_file": "Screenshot 2026-12-07 095939.png",
+      "clue": "clues/0095.webp",
+      "map": "maps/0095.webp",
+      "clue_width": 372,
+      "clue_height": 425,
+      "map_width": 441,
+      "map_height": 386
+    },
+    {
+      "id": "0096",
+      "source_file": "Screenshot 2026-12-07 100039.png",
+      "clue": "clues/0096.webp",
+      "map": "maps/0096.webp",
+      "clue_width": 372,
+      "clue_height": 425,
+      "map_width": 441,
+      "map_height": 412
+    },
+    {
+      "id": "0097",
+      "source_file": "Screenshot 2026-12-07 100044.png",
+      "clue": "clues/0097.webp",
+      "map": "maps/0097.webp",
+      "clue_width": 381,
+      "clue_height": 403,
+      "map_width": 452,
+      "map_height": 368
+    },
+    {
+      "id": "0098",
+      "source_file": "Screenshot 2026-12-07 100050.png",
+      "clue": "clues/0098.webp",
+      "map": "maps/0098.webp",
+      "clue_width": 366,
+      "clue_height": 425,
+      "map_width": 427,
+      "map_height": 424
+    },
+    {
+      "id": "0099",
+      "source_file": "Screenshot 2026-12-07 100055.png",
+      "clue": "clues/0099.webp",
+      "map": "maps/0099.webp",
+      "clue_width": 369,
+      "clue_height": 432,
+      "map_width": 372,
+      "map_height": 404
+    },
+    {
+      "id": "0100",
+      "source_file": "Screenshot 2026-12-07 100106.png",
+      "clue": "clues/0100.webp",
+      "map": "maps/0100.webp",
+      "clue_width": 388,
+      "clue_height": 417,
+      "map_width": 444,
+      "map_height": 424
+    },
+    {
+      "id": "0101",
+      "source_file": "Screenshot 2026-12-07 100111.png",
+      "clue": "clues/0101.webp",
+      "map": "maps/0101.webp",
+      "clue_width": 369,
+      "clue_height": 432,
+      "map_width": 427,
+      "map_height": 412
+    },
+    {
+      "id": "0102",
+      "source_file": "Screenshot 2026-12-07 100117.png",
+      "clue": "clues/0102.webp",
+      "map": "maps/0102.webp",
+      "clue_width": 369,
+      "clue_height": 432,
+      "map_width": 452,
+      "map_height": 480
+    },
+    {
+      "id": "0103",
+      "source_file": "Screenshot 2026-12-07 100123.png",
+      "clue": "clues/0103.webp",
+      "map": "maps/0103.webp",
+      "clue_width": 369,
+      "clue_height": 432,
+      "map_width": 443,
+      "map_height": 373
+    },
+    {
+      "id": "0104",
+      "source_file": "Screenshot 2026-12-07 100131.png",
+      "clue": "clues/0104.webp",
+      "map": "maps/0104.webp",
+      "clue_width": 455,
+      "clue_height": 477,
+      "map_width": 458,
+      "map_height": 477
+    },
+    {
+      "id": "0105",
+      "source_file": "Screenshot 2026-12-07 100137.png",
+      "clue": "clues/0105.webp",
+      "map": "maps/0105.webp",
+      "clue_width": 372,
+      "clue_height": 425,
+      "map_width": 441,
+      "map_height": 432
+    },
+    {
+      "id": "0106",
+      "source_file": "Screenshot 2026-12-07 100141.png",
+      "clue": "clues/0106.webp",
+      "map": "maps/0106.webp",
+      "clue_width": 363,
+      "clue_height": 424,
+      "map_width": 409,
+      "map_height": 391
+    },
+    {
+      "id": "0107",
+      "source_file": "Screenshot 2026-12-07 100147.png",
+      "clue": "clues/0107.webp",
+      "map": "maps/0107.webp",
+      "clue_width": 382,
+      "clue_height": 408,
+      "map_width": 441,
+      "map_height": 357
+    },
+    {
+      "id": "0108",
+      "source_file": "Screenshot 2026-12-07 100158.png",
+      "clue": "clues/0108.webp",
+      "map": "maps/0108.webp",
+      "clue_width": 387,
+      "clue_height": 425,
+      "map_width": 411,
+      "map_height": 408
+    },
+    {
+      "id": "0109",
+      "source_file": "Screenshot 2026-12-07 100204.png",
+      "clue": "clues/0109.webp",
+      "map": "maps/0109.webp",
+      "clue_width": 366,
+      "clue_height": 417,
+      "map_width": 420,
+      "map_height": 365
+    },
+    {
+      "id": "0110",
+      "source_file": "Screenshot 2026-12-07 100209.png",
+      "clue": "clues/0110.webp",
+      "map": "maps/0110.webp",
+      "clue_width": 354,
+      "clue_height": 414,
+      "map_width": 383,
+      "map_height": 417
+    },
+    {
+      "id": "0111",
+      "source_file": "Screenshot 2026-12-07 100215.png",
+      "clue": "clues/0111.webp",
+      "map": "maps/0111.webp",
+      "clue_width": 366,
+      "clue_height": 432,
+      "map_width": 403,
+      "map_height": 425
+    },
+    {
+      "id": "0112",
+      "source_file": "Screenshot 2026-12-07 100226.png",
+      "clue": "clues/0112.webp",
+      "map": "maps/0112.webp",
+      "clue_width": 383,
+      "clue_height": 432,
+      "map_width": 411,
+      "map_height": 417
+    },
+    {
+      "id": "0113",
+      "source_file": "Screenshot 2026-12-07 100231.png",
+      "clue": "clues/0113.webp",
+      "map": "maps/0113.webp",
+      "clue_width": 436,
+      "clue_height": 270,
+      "map_width": 345,
+      "map_height": 414
+    },
+    {
+      "id": "0114",
+      "source_file": "Screenshot 2026-12-07 100237.png",
+      "clue": "clues/0114.webp",
+      "map": "maps/0114.webp",
+      "clue_width": 366,
+      "clue_height": 408,
+      "map_width": 428,
+      "map_height": 412
+    },
+    {
+      "id": "0115",
+      "source_file": "Screenshot 2026-12-07 100242.png",
+      "clue": "clues/0115.webp",
+      "map": "maps/0115.webp",
+      "clue_width": 366,
+      "clue_height": 417,
+      "map_width": 383,
+      "map_height": 417
+    },
+    {
+      "id": "0116",
+      "source_file": "Screenshot 2026-12-07 100249.png",
+      "clue": "clues/0116.webp",
+      "map": "maps/0116.webp",
+      "clue_width": 366,
+      "clue_height": 424,
+      "map_width": 441,
+      "map_height": 425
+    },
+    {
+      "id": "0117",
+      "source_file": "Screenshot 2026-12-07 100254.png",
+      "clue": "clues/0117.webp",
+      "map": "maps/0117.webp",
+      "clue_width": 372,
+      "clue_height": 432,
+      "map_width": 443,
+      "map_height": 399
+    },
+    {
+      "id": "0118",
+      "source_file": "Screenshot 2026-12-07 100301.png",
+      "clue": "clues/0118.webp",
+      "map": "maps/0118.webp",
+      "clue_width": 446,
+      "clue_height": 366,
+      "map_width": 441,
+      "map_height": 432
+    },
+    {
+      "id": "0119",
+      "source_file": "Screenshot 2026-12-07 100305.png",
+      "clue": "clues/0119.webp",
+      "map": "maps/0119.webp",
+      "clue_width": 354,
+      "clue_height": 414,
+      "map_width": 420,
+      "map_height": 403
+    },
+    {
+      "id": "0120",
+      "source_file": "Screenshot 2026-12-07 100313.png",
+      "clue": "clues/0120.webp",
+      "map": "maps/0120.webp",
+      "clue_width": 443,
+      "clue_height": 386,
+      "map_width": 441,
+      "map_height": 386
+    },
+    {
+      "id": "0121",
+      "source_file": "Screenshot 2026-12-07 100318.png",
+      "clue": "clues/0121.webp",
+      "map": "maps/0121.webp",
+      "clue_width": 420,
+      "clue_height": 347,
+      "map_width": 415,
+      "map_height": 446
+    },
+    {
+      "id": "0122",
+      "source_file": "Screenshot 2026-12-07 100322.png",
+      "clue": "clues/0122.webp",
+      "map": "maps/0122.webp",
+      "clue_width": 348,
+      "clue_height": 399,
+      "map_width": 441,
+      "map_height": 438
+    },
+    {
+      "id": "0123",
+      "source_file": "Screenshot 2026-12-07 100327.png",
+      "clue": "clues/0123.webp",
+      "map": "maps/0123.webp",
+      "clue_width": 372,
+      "clue_height": 432,
+      "map_width": 433,
+      "map_height": 393
+    },
+    {
+      "id": "0124",
+      "source_file": "Screenshot 2026-12-07 100357.png",
+      "clue": "clues/0124.webp",
+      "map": "maps/0124.webp",
+      "clue_width": 410,
+      "clue_height": 434,
+      "map_width": 437,
+      "map_height": 432
+    },
+    {
+      "id": "0125",
+      "source_file": "Screenshot 2026-12-07 100403.png",
+      "clue": "clues/0125.webp",
+      "map": "maps/0125.webp",
+      "clue_width": 409,
+      "clue_height": 402,
+      "map_width": 446,
+      "map_height": 408
+    },
+    {
+      "id": "0126",
+      "source_file": "Screenshot 2026-12-07 100408.png",
+      "clue": "clues/0126.webp",
+      "map": "maps/0126.webp",
+      "clue_width": 366,
+      "clue_height": 425,
+      "map_width": 392,
+      "map_height": 418
+    },
+    {
+      "id": "0127",
+      "source_file": "Screenshot 2026-12-07 100413.png",
+      "clue": "clues/0127.webp",
+      "map": "maps/0127.webp",
+      "clue_width": 354,
+      "clue_height": 424,
+      "map_width": 411,
+      "map_height": 414
+    },
+    {
+      "id": "0128",
+      "source_file": "Screenshot 2026-12-07 100419.png",
+      "clue": "clues/0128.webp",
+      "map": "maps/0128.webp",
+      "clue_width": 404,
+      "clue_height": 424,
+      "map_width": 403,
+      "map_height": 366
+    },
+    {
+      "id": "0129",
+      "source_file": "Screenshot 2026-12-07 100424.png",
+      "clue": "clues/0129.webp",
+      "map": "maps/0129.webp",
+      "clue_width": 372,
+      "clue_height": 432,
+      "map_width": 448,
+      "map_height": 392
+    },
+    {
+      "id": "0130",
+      "source_file": "Screenshot 2026-12-07 100429.png",
+      "clue": "clues/0130.webp",
+      "map": "maps/0130.webp",
+      "clue_width": 345,
+      "clue_height": 402,
+      "map_width": 411,
+      "map_height": 417
+    },
+    {
+      "id": "0131",
+      "source_file": "Screenshot 2026-12-07 100433.png",
+      "clue": "clues/0131.webp",
+      "map": "maps/0131.webp",
+      "clue_width": 366,
+      "clue_height": 402,
+      "map_width": 441,
+      "map_height": 393
+    },
+    {
+      "id": "0132",
+      "source_file": "Screenshot 2026-12-07 100440.png",
+      "clue": "clues/0132.webp",
+      "map": "maps/0132.webp",
+      "clue_width": 392,
+      "clue_height": 425,
+      "map_width": 445,
+      "map_height": 413
+    },
+    {
+      "id": "0133",
+      "source_file": "Screenshot 2026-12-07 100446.png",
+      "clue": "clues/0133.webp",
+      "map": "maps/0133.webp",
+      "clue_width": 372,
+      "clue_height": 424,
+      "map_width": 446,
+      "map_height": 424
+    },
+    {
+      "id": "0134",
+      "source_file": "Screenshot 2026-12-07 100451.png",
+      "clue": "clues/0134.webp",
+      "map": "maps/0134.webp",
+      "clue_width": 372,
+      "clue_height": 408,
+      "map_width": 441,
+      "map_height": 413
+    },
+    {
+      "id": "0135",
+      "source_file": "Screenshot 2026-12-07 100457.png",
+      "clue": "clues/0135.webp",
+      "map": "maps/0135.webp",
+      "clue_width": 433,
+      "clue_height": 432,
+      "map_width": 428,
+      "map_height": 386
+    },
+    {
+      "id": "0136",
+      "source_file": "Screenshot 2026-12-07 100504.png",
+      "clue": "clues/0136.webp",
+      "map": "maps/0136.webp",
+      "clue_width": 437,
+      "clue_height": 413,
+      "map_width": 436,
+      "map_height": 386
+    },
+    {
+      "id": "0137",
+      "source_file": "Screenshot 2026-12-07 100509.png",
+      "clue": "clues/0137.webp",
+      "map": "maps/0137.webp",
+      "clue_width": 437,
+      "clue_height": 424,
+      "map_width": 441,
+      "map_height": 386
+    },
+    {
+      "id": "0138",
+      "source_file": "Screenshot 2026-12-07 100515.png",
+      "clue": "clues/0138.webp",
+      "map": "maps/0138.webp",
+      "clue_width": 434,
+      "clue_height": 424,
+      "map_width": 445,
+      "map_height": 408
+    },
+    {
+      "id": "0139",
+      "source_file": "Screenshot 2026-12-07 100521.png",
+      "clue": "clues/0139.webp",
+      "map": "maps/0139.webp",
+      "clue_width": 442,
+      "clue_height": 424,
+      "map_width": 427,
+      "map_height": 432
+    },
+    {
+      "id": "0140",
+      "source_file": "Screenshot 2026-12-07 100527.png",
+      "clue": "clues/0140.webp",
+      "map": "maps/0140.webp",
+      "clue_width": 427,
+      "clue_height": 417,
+      "map_width": 428,
+      "map_height": 414
+    },
+    {
+      "id": "0141",
+      "source_file": "Screenshot 2026-12-07 100532.png",
+      "clue": "clues/0141.webp",
+      "map": "maps/0141.webp",
+      "clue_width": 433,
+      "clue_height": 418,
+      "map_width": 447,
+      "map_height": 412
+    },
+    {
+      "id": "0142",
+      "source_file": "Screenshot 2026-12-07 100537.png",
+      "clue": "clues/0142.webp",
+      "map": "maps/0142.webp",
+      "clue_width": 446,
+      "clue_height": 432,
+      "map_width": 445,
+      "map_height": 413
+    },
+    {
+      "id": "0143",
+      "source_file": "Screenshot 2026-12-07 100542.png",
+      "clue": "clues/0143.webp",
+      "map": "maps/0143.webp",
+      "clue_width": 433,
+      "clue_height": 417,
+      "map_width": 452,
+      "map_height": 433
+    },
+    {
+      "id": "0144",
+      "source_file": "Screenshot 2026-12-07 100552.png",
+      "clue": "clues/0144.webp",
+      "map": "maps/0144.webp",
+      "clue_width": 391,
+      "clue_height": 417,
+      "map_width": 434,
+      "map_height": 414
+    },
+    {
+      "id": "0145",
+      "source_file": "Screenshot 2026-12-07 100558.png",
+      "clue": "clues/0145.webp",
+      "map": "maps/0145.webp",
+      "clue_width": 381,
+      "clue_height": 417,
+      "map_width": 449,
+      "map_height": 399
+    },
+    {
+      "id": "0146",
+      "source_file": "Screenshot 2026-12-07 100603.png",
+      "clue": "clues/0146.webp",
+      "map": "maps/0146.webp",
+      "clue_width": 369,
+      "clue_height": 424,
+      "map_width": 382,
+      "map_height": 432
+    },
+    {
+      "id": "0147",
+      "source_file": "Screenshot 2026-12-07 100609.png",
+      "clue": "clues/0147.webp",
+      "map": "maps/0147.webp",
+      "clue_width": 372,
+      "clue_height": 425,
+      "map_width": 442,
+      "map_height": 419
+    },
+    {
+      "id": "0148",
+      "source_file": "Screenshot 2026-12-07 100617.png",
+      "clue": "clues/0148.webp",
+      "map": "maps/0148.webp",
+      "clue_width": 404,
+      "clue_height": 425,
+      "map_width": 441,
+      "map_height": 385
+    },
+    {
+      "id": "0149",
+      "source_file": "Screenshot 2026-12-07 100622.png",
+      "clue": "clues/0149.webp",
+      "map": "maps/0149.webp",
+      "clue_width": 383,
+      "clue_height": 432,
+      "map_width": 445,
+      "map_height": 418
+    },
+    {
+      "id": "0150",
+      "source_file": "Screenshot 2026-12-07 100627.png",
+      "clue": "clues/0150.webp",
+      "map": "maps/0150.webp",
+      "clue_width": 366,
+      "clue_height": 432,
+      "map_width": 434,
+      "map_height": 417
+    },
+    {
+      "id": "0151",
+      "source_file": "Screenshot 2026-12-07 100632.png",
+      "clue": "clues/0151.webp",
+      "map": "maps/0151.webp",
+      "clue_width": 443,
+      "clue_height": 428,
+      "map_width": 442,
+      "map_height": 425
+    },
+    {
+      "id": "0152",
+      "source_file": "Screenshot 2026-12-07 100639.png",
+      "clue": "clues/0152.webp",
+      "map": "maps/0152.webp",
+      "clue_width": 366,
+      "clue_height": 424,
+      "map_width": 433,
+      "map_height": 385
+    },
+    {
+      "id": "0153",
+      "source_file": "Screenshot 2026-12-07 100644.png",
+      "clue": "clues/0153.webp",
+      "map": "maps/0153.webp",
+      "clue_width": 348,
+      "clue_height": 413,
+      "map_width": 366,
+      "map_height": 417
+    },
+    {
+      "id": "0154",
+      "source_file": "Screenshot 2026-12-07 100649.png",
+      "clue": "clues/0154.webp",
+      "map": "maps/0154.webp",
+      "clue_width": 381,
+      "clue_height": 425,
+      "map_width": 401,
+      "map_height": 408
+    },
+    {
+      "id": "0155",
+      "source_file": "Screenshot 2026-12-07 100655.png",
+      "clue": "clues/0155.webp",
+      "map": "maps/0155.webp",
+      "clue_width": 354,
+      "clue_height": 417,
+      "map_width": 441,
+      "map_height": 339
+    },
+    {
+      "id": "0156",
+      "source_file": "Screenshot 2026-12-07 100703.png",
+      "clue": "clues/0156.webp",
+      "map": "maps/0156.webp",
+      "clue_width": 428,
+      "clue_height": 408,
+      "map_width": 446,
+      "map_height": 399
+    },
+    {
+      "id": "0157",
+      "source_file": "Screenshot 2026-12-07 100709.png",
+      "clue": "clues/0157.webp",
+      "map": "maps/0157.webp",
+      "clue_width": 420,
+      "clue_height": 425,
+      "map_width": 433,
+      "map_height": 413
+    },
+    {
+      "id": "0158",
+      "source_file": "Screenshot 2026-12-07 100715.png",
+      "clue": "clues/0158.webp",
+      "map": "maps/0158.webp",
+      "clue_width": 369,
+      "clue_height": 424,
+      "map_width": 411,
+      "map_height": 391
+    },
+    {
+      "id": "0159",
+      "source_file": "Screenshot 2026-12-07 100720.png",
+      "clue": "clues/0159.webp",
+      "map": "maps/0159.webp",
+      "clue_width": 354,
+      "clue_height": 412,
+      "map_width": 420,
+      "map_height": 358
+    },
+    {
+      "id": "0160",
+      "source_file": "Screenshot 2026-12-07 100728.png",
+      "clue": "clues/0160.webp",
+      "map": "maps/0160.webp",
+      "clue_width": 400,
+      "clue_height": 408,
+      "map_width": 427,
+      "map_height": 403
+    },
+    {
+      "id": "0161",
+      "source_file": "Screenshot 2026-12-07 100732.png",
+      "clue": "clues/0161.webp",
+      "map": "maps/0161.webp",
+      "clue_width": 433,
+      "clue_height": 385,
+      "map_width": 441,
+      "map_height": 408
+    },
+    {
+      "id": "0162",
+      "source_file": "Screenshot 2026-12-07 100738.png",
+      "clue": "clues/0162.webp",
+      "map": "maps/0162.webp",
+      "clue_width": 369,
+      "clue_height": 424,
+      "map_width": 420,
+      "map_height": 366
+    },
+    {
+      "id": "0163",
+      "source_file": "Screenshot 2026-12-07 100743.png",
+      "clue": "clues/0163.webp",
+      "map": "maps/0163.webp",
+      "clue_width": 354,
+      "clue_height": 408,
+      "map_width": 401,
+      "map_height": 419
+    },
+    {
+      "id": "0164",
+      "source_file": "Screenshot 2026-12-07 100752.png",
+      "clue": "clues/0164.webp",
+      "map": "maps/0164.webp",
+      "clue_width": 387,
+      "clue_height": 444,
+      "map_width": 428,
+      "map_height": 385
+    },
+    {
+      "id": "0165",
+      "source_file": "Screenshot 2026-12-07 100757.png",
+      "clue": "clues/0165.webp",
+      "map": "maps/0165.webp",
+      "clue_width": 372,
+      "clue_height": 424,
+      "map_width": 382,
+      "map_height": 414
+    },
+    {
+      "id": "0166",
+      "source_file": "Screenshot 2026-12-07 100802.png",
+      "clue": "clues/0166.webp",
+      "map": "maps/0166.webp",
+      "clue_width": 367,
+      "clue_height": 428,
+      "map_width": 452,
+      "map_height": 422
+    },
+    {
+      "id": "0167",
+      "source_file": "Screenshot 2026-12-07 100806.png",
+      "clue": "clues/0167.webp",
+      "map": "maps/0167.webp",
+      "clue_width": 354,
+      "clue_height": 412,
+      "map_width": 375,
+      "map_height": 414
+    },
+    {
+      "id": "0168",
+      "source_file": "Screenshot 2026-12-07 100815.png",
+      "clue": "clues/0168.webp",
+      "map": "maps/0168.webp",
+      "clue_width": 375,
+      "clue_height": 412,
+      "map_width": 420,
+      "map_height": 412
+    },
+    {
+      "id": "0169",
+      "source_file": "Screenshot 2026-12-07 100820.png",
+      "clue": "clues/0169.webp",
+      "map": "maps/0169.webp",
+      "clue_width": 367,
+      "clue_height": 418,
+      "map_width": 427,
+      "map_height": 399
+    },
+    {
+      "id": "0170",
+      "source_file": "Screenshot 2026-12-07 100825.png",
+      "clue": "clues/0170.webp",
+      "map": "maps/0170.webp",
+      "clue_width": 366,
+      "clue_height": 418,
+      "map_width": 437,
+      "map_height": 372
+    },
+    {
+      "id": "0171",
+      "source_file": "Screenshot 2026-12-07 100829.png",
+      "clue": "clues/0171.webp",
+      "map": "maps/0171.webp",
+      "clue_width": 372,
+      "clue_height": 432,
+      "map_width": 420,
+      "map_height": 351
+    },
+    {
+      "id": "0172",
+      "source_file": "Screenshot 2026-12-07 100836.png",
+      "clue": "clues/0172.webp",
+      "map": "maps/0172.webp",
+      "clue_width": 388,
+      "clue_height": 417,
+      "map_width": 411,
+      "map_height": 391
+    },
+    {
+      "id": "0173",
+      "source_file": "Screenshot 2026-12-07 100842.png",
+      "clue": "clues/0173.webp",
+      "map": "maps/0173.webp",
+      "clue_width": 369,
+      "clue_height": 432,
+      "map_width": 441,
+      "map_height": 399
+    },
+    {
+      "id": "0174",
+      "source_file": "Screenshot 2026-12-07 100847.png",
+      "clue": "clues/0174.webp",
+      "map": "maps/0174.webp",
+      "clue_width": 375,
+      "clue_height": 438,
+      "map_width": 444,
+      "map_height": 393
+    },
+    {
+      "id": "0175",
+      "source_file": "Screenshot 2026-12-07 100852.png",
+      "clue": "clues/0175.webp",
+      "map": "maps/0175.webp",
+      "clue_width": 354,
+      "clue_height": 414,
+      "map_width": 452,
+      "map_height": 388
+    },
+    {
+      "id": "0176",
+      "source_file": "Screenshot 2026-12-07 100858.png",
+      "clue": "clues/0176.webp",
+      "map": "maps/0176.webp",
+      "clue_width": 420,
+      "clue_height": 405,
+      "map_width": 420,
+      "map_height": 418
+    },
+    {
+      "id": "0177",
+      "source_file": "Screenshot 2026-12-07 100903.png",
+      "clue": "clues/0177.webp",
+      "map": "maps/0177.webp",
+      "clue_width": 372,
+      "clue_height": 432,
+      "map_width": 420,
+      "map_height": 372
+    },
+    {
+      "id": "0178",
+      "source_file": "Screenshot 2026-12-07 100908.png",
+      "clue": "clues/0178.webp",
+      "map": "maps/0178.webp",
+      "clue_width": 366,
+      "clue_height": 417,
+      "map_width": 411,
+      "map_height": 413
+    },
+    {
+      "id": "0179",
+      "source_file": "Screenshot 2026-12-07 100913.png",
+      "clue": "clues/0179.webp",
+      "map": "maps/0179.webp",
+      "clue_width": 354,
+      "clue_height": 425,
+      "map_width": 420,
+      "map_height": 399
+    },
+    {
+      "id": "0180",
+      "source_file": "Screenshot 2026-12-07 100920.png",
+      "clue": "clues/0180.webp",
+      "map": "maps/0180.webp",
+      "clue_width": 392,
+      "clue_height": 413,
+      "map_width": 428,
+      "map_height": 366
+    },
+    {
+      "id": "0181",
+      "source_file": "Screenshot 2026-12-07 100925.png",
+      "clue": "clues/0181.webp",
+      "map": "maps/0181.webp",
+      "clue_width": 366,
+      "clue_height": 425,
+      "map_width": 433,
+      "map_height": 393
+    },
+    {
+      "id": "0182",
+      "source_file": "Screenshot 2026-12-07 100930.png",
+      "clue": "clues/0182.webp",
+      "map": "maps/0182.webp",
+      "clue_width": 433,
+      "clue_height": 408,
+      "map_width": 345,
+      "map_height": 419
+    },
+    {
+      "id": "0183",
+      "source_file": "Screenshot 2026-12-07 100934.png",
+      "clue": "clues/0183.webp",
+      "map": "maps/0183.webp",
+      "clue_width": 389,
+      "clue_height": 427,
+      "map_width": 428,
+      "map_height": 419
+    },
+    {
+      "id": "0184",
+      "source_file": "Screenshot 2026-12-07 101004.png",
+      "clue": "clues/0184.webp",
+      "map": "maps/0184.webp",
+      "clue_width": 366,
+      "clue_height": 408,
+      "map_width": 420,
+      "map_height": 419
+    },
+    {
+      "id": "0185",
+      "source_file": "Screenshot 2026-12-07 101009.png",
+      "clue": "clues/0185.webp",
+      "map": "maps/0185.webp",
+      "clue_width": 354,
+      "clue_height": 419,
+      "map_width": 437,
+      "map_height": 404
+    },
+    {
+      "id": "0186",
+      "source_file": "Screenshot 2026-12-07 101014.png",
+      "clue": "clues/0186.webp",
+      "map": "maps/0186.webp",
+      "clue_width": 354,
+      "clue_height": 413,
+      "map_width": 444,
+      "map_height": 432
+    },
+    {
+      "id": "0187",
+      "source_file": "Screenshot 2026-12-07 101019.png",
+      "clue": "clues/0187.webp",
+      "map": "maps/0187.webp",
+      "clue_width": 369,
+      "clue_height": 432,
+      "map_width": 411,
+      "map_height": 432
+    },
+    {
+      "id": "0188",
+      "source_file": "Screenshot 2026-12-07 101157.png",
+      "clue": "clues/0188.webp",
+      "map": "maps/0188.webp",
+      "clue_width": 381,
+      "clue_height": 408,
+      "map_width": 411,
+      "map_height": 418
+    },
+    {
+      "id": "0189",
+      "source_file": "Screenshot 2026-12-07 101202.png",
+      "clue": "clues/0189.webp",
+      "map": "maps/0189.webp",
+      "clue_width": 372,
+      "clue_height": 424,
+      "map_width": 437,
+      "map_height": 391
+    },
+    {
+      "id": "0190",
+      "source_file": "Screenshot 2026-12-07 101206.png",
+      "clue": "clues/0190.webp",
+      "map": "maps/0190.webp",
+      "clue_width": 381,
+      "clue_height": 428,
+      "map_width": 420,
+      "map_height": 331
+    },
+    {
+      "id": "0191",
+      "source_file": "Screenshot 2026-12-07 101211.png",
+      "clue": "clues/0191.webp",
+      "map": "maps/0191.webp",
+      "clue_width": 369,
+      "clue_height": 424,
+      "map_width": 427,
+      "map_height": 417
+    },
+    {
+      "id": "0192",
+      "source_file": "Screenshot 2026-12-07 101227.png",
+      "clue": "clues/0192.webp",
+      "map": "maps/0192.webp",
+      "clue_width": 381,
+      "clue_height": 403,
+      "map_width": 366,
+      "map_height": 424
+    },
+    {
+      "id": "0193",
+      "source_file": "Screenshot 2026-12-07 101232.png",
+      "clue": "clues/0193.webp",
+      "map": "maps/0193.webp",
+      "clue_width": 367,
+      "clue_height": 425,
+      "map_width": 433,
+      "map_height": 385
+    },
+    {
+      "id": "0194",
+      "source_file": "Screenshot 2026-12-07 101236.png",
+      "clue": "clues/0194.webp",
+      "map": "maps/0194.webp",
+      "clue_width": 367,
+      "clue_height": 418,
+      "map_width": 452,
+      "map_height": 408
+    },
+    {
+      "id": "0195",
+      "source_file": "Screenshot 2026-12-07 101241.png",
+      "clue": "clues/0195.webp",
+      "map": "maps/0195.webp",
+      "clue_width": 436,
+      "clue_height": 432,
+      "map_width": 434,
+      "map_height": 374
+    },
+    {
+      "id": "0196",
+      "source_file": "Screenshot 2026-12-07 101248.png",
+      "clue": "clues/0196.webp",
+      "map": "maps/0196.webp",
+      "clue_width": 372,
+      "clue_height": 419,
+      "map_width": 437,
+      "map_height": 385
+    },
+    {
+      "id": "0197",
+      "source_file": "Screenshot 2026-12-07 101253.png",
+      "clue": "clues/0197.webp",
+      "map": "maps/0197.webp",
+      "clue_width": 372,
+      "clue_height": 412,
+      "map_width": 443,
+      "map_height": 414
+    },
+    {
+      "id": "0198",
+      "source_file": "Screenshot 2026-12-07 101258.png",
+      "clue": "clues/0198.webp",
+      "map": "maps/0198.webp",
+      "clue_width": 345,
+      "clue_height": 417,
+      "map_width": 449,
+      "map_height": 309
+    },
+    {
+      "id": "0199",
+      "source_file": "Screenshot 2026-12-07 101303.png",
+      "clue": "clues/0199.webp",
+      "map": "maps/0199.webp",
+      "clue_width": 372,
+      "clue_height": 427,
+      "map_width": 411,
+      "map_height": 414
+    },
+    {
+      "id": "0200",
+      "source_file": "Screenshot 2026-12-07 101311.png",
+      "clue": "clues/0200.webp",
+      "map": "maps/0200.webp",
+      "clue_width": 366,
+      "clue_height": 418,
+      "map_width": 443,
+      "map_height": 399
+    },
+    {
+      "id": "0201",
+      "source_file": "Screenshot 2026-12-07 101316.png",
+      "clue": "clues/0201.webp",
+      "map": "maps/0201.webp",
+      "clue_width": 372,
+      "clue_height": 432,
+      "map_width": 445,
+      "map_height": 412
+    },
+    {
+      "id": "0202",
+      "source_file": "Screenshot 2026-12-07 101321.png",
+      "clue": "clues/0202.webp",
+      "map": "maps/0202.webp",
+      "clue_width": 372,
+      "clue_height": 428,
+      "map_width": 428,
+      "map_height": 419
+    },
+    {
+      "id": "0203",
+      "source_file": "Screenshot 2026-12-07 101327.png",
+      "clue": "clues/0203.webp",
+      "map": "maps/0203.webp",
+      "clue_width": 433,
+      "clue_height": 417,
+      "map_width": 443,
+      "map_height": 408
+    },
+    {
+      "id": "0204",
+      "source_file": "Screenshot 2026-12-07 101332.png",
+      "clue": "clues/0204.webp",
+      "map": "maps/0204.webp",
+      "clue_width": 372,
+      "clue_height": 432,
+      "map_width": 411,
+      "map_height": 416
+    },
+    {
+      "id": "0205",
+      "source_file": "Screenshot 2026-12-07 101337.png",
+      "clue": "clues/0205.webp",
+      "map": "maps/0205.webp",
+      "clue_width": 354,
+      "clue_height": 432,
+      "map_width": 436,
+      "map_height": 404
+    },
+    {
+      "id": "0206",
+      "source_file": "Screenshot 2026-12-07 101342.png",
+      "clue": "clues/0206.webp",
+      "map": "maps/0206.webp",
+      "clue_width": 372,
+      "clue_height": 432,
+      "map_width": 427,
+      "map_height": 408
+    },
+    {
+      "id": "0207",
+      "source_file": "Screenshot 2026-12-07 101348.png",
+      "clue": "clues/0207.webp",
+      "map": "maps/0207.webp",
+      "clue_width": 381,
+      "clue_height": 428,
+      "map_width": 437,
+      "map_height": 419
+    },
+    {
+      "id": "0208",
+      "source_file": "Screenshot 2026-12-07 101353.png",
+      "clue": "clues/0208.webp",
+      "map": "maps/0208.webp",
+      "clue_width": 369,
+      "clue_height": 428,
+      "map_width": 434,
+      "map_height": 419
+    },
+    {
+      "id": "0209",
+      "source_file": "Screenshot 2026-12-07 101358.png",
+      "clue": "clues/0209.webp",
+      "map": "maps/0209.webp",
+      "clue_width": 420,
+      "clue_height": 413,
+      "map_width": 443,
+      "map_height": 413
+    },
+    {
+      "id": "0210",
+      "source_file": "Screenshot 2026-12-07 101403.png",
+      "clue": "clues/0210.webp",
+      "map": "maps/0210.webp",
+      "clue_width": 354,
+      "clue_height": 419,
+      "map_width": 444,
+      "map_height": 366
+    },
+    {
+      "id": "0211",
+      "source_file": "Screenshot 2026-12-07 101414.png",
+      "clue": "clues/0211.webp",
+      "map": "maps/0211.webp",
+      "clue_width": 372,
+      "clue_height": 419,
+      "map_width": 381,
+      "map_height": 419
+    },
+    {
+      "id": "0212",
+      "source_file": "Screenshot 2026-12-07 101418.png",
+      "clue": "clues/0212.webp",
+      "map": "maps/0212.webp",
+      "clue_width": 369,
+      "clue_height": 425,
+      "map_width": 444,
+      "map_height": 372
+    },
+    {
+      "id": "0213",
+      "source_file": "Screenshot 2026-12-07 101423.png",
+      "clue": "clues/0213.webp",
+      "map": "maps/0213.webp",
+      "clue_width": 354,
+      "clue_height": 414,
+      "map_width": 444,
+      "map_height": 393
+    },
+    {
+      "id": "0214",
+      "source_file": "Screenshot 2026-12-07 101428.png",
+      "clue": "clues/0214.webp",
+      "map": "maps/0214.webp",
+      "clue_width": 442,
+      "clue_height": 393,
+      "map_width": 411,
+      "map_height": 392
+    },
+    {
+      "id": "0215",
+      "source_file": "Screenshot 2026-12-07 101435.png",
+      "clue": "clues/0215.webp",
+      "map": "maps/0215.webp",
+      "clue_width": 442,
+      "clue_height": 419,
+      "map_width": 448,
+      "map_height": 438
+    },
+    {
+      "id": "0216",
+      "source_file": "Screenshot 2026-12-07 101439.png",
+      "clue": "clues/0216.webp",
+      "map": "maps/0216.webp",
+      "clue_width": 403,
+      "clue_height": 433,
+      "map_width": 444,
+      "map_height": 427
+    },
+    {
+      "id": "0217",
+      "source_file": "Screenshot 2026-12-07 101444.png",
+      "clue": "clues/0217.webp",
+      "map": "maps/0217.webp",
+      "clue_width": 427,
+      "clue_height": 427,
+      "map_width": 434,
+      "map_height": 432
+    },
+    {
+      "id": "0218",
+      "source_file": "Screenshot 2026-12-07 101449.png",
+      "clue": "clues/0218.webp",
+      "map": "maps/0218.webp",
+      "clue_width": 354,
+      "clue_height": 432,
+      "map_width": 434,
+      "map_height": 362
+    },
+    {
+      "id": "0219",
+      "source_file": "Screenshot 2026-12-07 101455.png",
+      "clue": "clues/0219.webp",
+      "map": "maps/0219.webp",
+      "clue_width": 441,
+      "clue_height": 408,
+      "map_width": 437,
+      "map_height": 432
+    },
+    {
+      "id": "0220",
+      "source_file": "Screenshot 2026-12-07 101459.png",
+      "clue": "clues/0220.webp",
+      "map": "maps/0220.webp",
+      "clue_width": 433,
+      "clue_height": 424,
+      "map_width": 427,
+      "map_height": 419
+    },
+    {
+      "id": "0221",
+      "source_file": "Screenshot 2026-12-07 101503.png",
+      "clue": "clues/0221.webp",
+      "map": "maps/0221.webp",
+      "clue_width": 427,
+      "clue_height": 414,
+      "map_width": 441,
+      "map_height": 415
+    },
+    {
+      "id": "0222",
+      "source_file": "Screenshot 2026-12-07 101508.png",
+      "clue": "clues/0222.webp",
+      "map": "maps/0222.webp",
+      "clue_width": 456,
+      "clue_height": 410,
+      "map_width": 456,
+      "map_height": 477
+    },
+    {
+      "id": "0223",
+      "source_file": "Screenshot 2026-12-07 101515.png",
+      "clue": "clues/0223.webp",
+      "map": "maps/0223.webp",
+      "clue_width": 434,
+      "clue_height": 392,
+      "map_width": 448,
+      "map_height": 432
+    },
+    {
+      "id": "0224",
+      "source_file": "Screenshot 2026-12-07 101520.png",
+      "clue": "clues/0224.webp",
+      "map": "maps/0224.webp",
+      "clue_width": 441,
+      "clue_height": 415,
+      "map_width": 442,
+      "map_height": 398
+    },
+    {
+      "id": "0225",
+      "source_file": "Screenshot 2026-12-07 101524.png",
+      "clue": "clues/0225.webp",
+      "map": "maps/0225.webp",
+      "clue_width": 427,
+      "clue_height": 410,
+      "map_width": 449,
+      "map_height": 432
+    },
+    {
+      "id": "0226",
+      "source_file": "Screenshot 2026-12-07 101528.png",
+      "clue": "clues/0226.webp",
+      "map": "maps/0226.webp",
+      "clue_width": 420,
+      "clue_height": 408,
+      "map_width": 420,
+      "map_height": 428
+    },
+    {
+      "id": "0227",
+      "source_file": "Screenshot 2026-12-07 101534.png",
+      "clue": "clues/0227.webp",
+      "map": "maps/0227.webp",
+      "clue_width": 455,
+      "clue_height": 477,
+      "map_width": 456,
+      "map_height": 477
+    },
+    {
+      "id": "0228",
+      "source_file": "Screenshot 2026-12-07 101538.png",
+      "clue": "clues/0228.webp",
+      "map": "maps/0228.webp",
+      "clue_width": 434,
+      "clue_height": 422,
+      "map_width": 443,
+      "map_height": 424
+    },
+    {
+      "id": "0229",
+      "source_file": "Screenshot 2026-12-07 101542.png",
+      "clue": "clues/0229.webp",
+      "map": "maps/0229.webp",
+      "clue_width": 444,
+      "clue_height": 432,
+      "map_width": 437,
+      "map_height": 425
+    },
+    {
+      "id": "0230",
+      "source_file": "Screenshot 2026-12-07 101547.png",
+      "clue": "clues/0230.webp",
+      "map": "maps/0230.webp",
+      "clue_width": 437,
+      "clue_height": 425,
+      "map_width": 428,
+      "map_height": 428
+    },
+    {
+      "id": "0231",
+      "source_file": "Screenshot 2026-12-07 101553.png",
+      "clue": "clues/0231.webp",
+      "map": "maps/0231.webp",
+      "clue_width": 455,
+      "clue_height": 477,
+      "map_width": 456,
+      "map_height": 477
+    },
+    {
+      "id": "0232",
+      "source_file": "Screenshot 2026-12-07 101558.png",
+      "clue": "clues/0232.webp",
+      "map": "maps/0232.webp",
+      "clue_width": 446,
+      "clue_height": 432,
+      "map_width": 449,
+      "map_height": 438
+    },
+    {
+      "id": "0233",
+      "source_file": "Screenshot 2026-12-07 101604.png",
+      "clue": "clues/0233.webp",
+      "map": "maps/0233.webp",
+      "clue_width": 443,
+      "clue_height": 424,
+      "map_width": 449,
+      "map_height": 432
+    },
+    {
+      "id": "0234",
+      "source_file": "Screenshot 2026-12-07 101610.png",
+      "clue": "clues/0234.webp",
+      "map": "maps/0234.webp",
+      "clue_width": 382,
+      "clue_height": 438,
+      "map_width": 441,
+      "map_height": 428
+    },
+    {
+      "id": "0235",
+      "source_file": "Screenshot 2026-12-07 101619.png",
+      "clue": "clues/0235.webp",
+      "map": "maps/0235.webp",
+      "clue_width": 433,
+      "clue_height": 408,
+      "map_width": 436,
+      "map_height": 417
+    },
+    {
+      "id": "0236",
+      "source_file": "Screenshot 2026-12-07 101624.png",
+      "clue": "clues/0236.webp",
+      "map": "maps/0236.webp",
+      "clue_width": 387,
+      "clue_height": 414,
+      "map_width": 436,
+      "map_height": 351
+    },
+    {
+      "id": "0237",
+      "source_file": "Screenshot 2026-12-07 101628.png",
+      "clue": "clues/0237.webp",
+      "map": "maps/0237.webp",
+      "clue_width": 388,
+      "clue_height": 424,
+      "map_width": 442,
+      "map_height": 428
+    },
+    {
+      "id": "0238",
+      "source_file": "Screenshot 2026-12-07 101656.png",
+      "clue": "clues/0238.webp",
+      "map": "maps/0238.webp",
+      "clue_width": 400,
+      "clue_height": 438,
+      "map_width": 411,
+      "map_height": 432
+    },
+    {
+      "id": "0239",
+      "source_file": "Screenshot 2026-12-07 101700.png",
+      "clue": "clues/0239.webp",
+      "map": "maps/0239.webp",
+      "clue_width": 436,
+      "clue_height": 419,
+      "map_width": 446,
+      "map_height": 408
+    },
+    {
+      "id": "0240",
+      "source_file": "Screenshot 2026-12-07 101705.png",
+      "clue": "clues/0240.webp",
+      "map": "maps/0240.webp",
+      "clue_width": 444,
+      "clue_height": 427,
+      "map_width": 448,
+      "map_height": 363
+    },
+    {
+      "id": "0241",
+      "source_file": "Screenshot 2026-12-07 101709.png",
+      "clue": "clues/0241.webp",
+      "map": "maps/0241.webp",
+      "clue_width": 372,
+      "clue_height": 418,
+      "map_width": 442,
+      "map_height": 366
+    },
+    {
+      "id": "0242",
+      "source_file": "Screenshot 2026-12-07 101715.png",
+      "clue": "clues/0242.webp",
+      "map": "maps/0242.webp",
+      "clue_width": 383,
+      "clue_height": 418,
+      "map_width": 441,
+      "map_height": 392
+    },
+    {
+      "id": "0243",
+      "source_file": "Screenshot 2026-12-07 101720.png",
+      "clue": "clues/0243.webp",
+      "map": "maps/0243.webp",
+      "clue_width": 387,
+      "clue_height": 428,
+      "map_width": 441,
+      "map_height": 427
+    },
+    {
+      "id": "0244",
+      "source_file": "Screenshot 2026-12-07 101724.png",
+      "clue": "clues/0244.webp",
+      "map": "maps/0244.webp",
+      "clue_width": 348,
+      "clue_height": 428,
+      "map_width": 449,
+      "map_height": 408
+    },
+    {
+      "id": "0245",
+      "source_file": "Screenshot 2026-12-07 101729.png",
+      "clue": "clues/0245.webp",
+      "map": "maps/0245.webp",
+      "clue_width": 366,
+      "clue_height": 424,
+      "map_width": 445,
+      "map_height": 393
+    },
+    {
+      "id": "0246",
+      "source_file": "Screenshot 2026-12-07 101735.png",
+      "clue": "clues/0246.webp",
+      "map": "maps/0246.webp",
+      "clue_width": 392,
+      "clue_height": 425,
+      "map_width": 442,
+      "map_height": 438
+    },
+    {
+      "id": "0247",
+      "source_file": "Screenshot 2026-12-07 101739.png",
+      "clue": "clues/0247.webp",
+      "map": "maps/0247.webp",
+      "clue_width": 387,
+      "clue_height": 432,
+      "map_width": 446,
+      "map_height": 427
+    },
+    {
+      "id": "0248",
+      "source_file": "Screenshot 2026-12-07 101744.png",
+      "clue": "clues/0248.webp",
+      "map": "maps/0248.webp",
+      "clue_width": 372,
+      "clue_height": 434,
+      "map_width": 445,
+      "map_height": 412
+    },
+    {
+      "id": "0249",
+      "source_file": "Screenshot 2026-12-07 101749.png",
+      "clue": "clues/0249.webp",
+      "map": "maps/0249.webp",
+      "clue_width": 400,
+      "clue_height": 432,
+      "map_width": 437,
+      "map_height": 372
+    },
+    {
+      "id": "0250",
+      "source_file": "Screenshot 2026-12-07 101756.png",
+      "clue": "clues/0250.webp",
+      "map": "maps/0250.webp",
+      "clue_width": 391,
+      "clue_height": 419,
+      "map_width": 448,
+      "map_height": 417
+    },
+    {
+      "id": "0251",
+      "source_file": "Screenshot 2026-12-07 101800.png",
+      "clue": "clues/0251.webp",
+      "map": "maps/0251.webp",
+      "clue_width": 420,
+      "clue_height": 427,
+      "map_width": 436,
+      "map_height": 341
+    },
+    {
+      "id": "0252",
+      "source_file": "Screenshot 2026-12-07 101806.png",
+      "clue": "clues/0252.webp",
+      "map": "maps/0252.webp",
+      "clue_width": 382,
+      "clue_height": 438,
+      "map_width": 420,
+      "map_height": 419
+    },
+    {
+      "id": "0253",
+      "source_file": "Screenshot 2026-12-07 101810.png",
+      "clue": "clues/0253.webp",
+      "map": "maps/0253.webp",
+      "clue_width": 381,
+      "clue_height": 425,
+      "map_width": 437,
+      "map_height": 393
+    },
+    {
+      "id": "0254",
+      "source_file": "Screenshot 2026-12-07 101818.png",
+      "clue": "clues/0254.webp",
+      "map": "maps/0254.webp",
+      "clue_width": 381,
+      "clue_height": 427,
+      "map_width": 434,
+      "map_height": 425
+    },
+    {
+      "id": "0255",
+      "source_file": "Screenshot 2026-12-07 101825.png",
+      "clue": "clues/0255.webp",
+      "map": "maps/0255.webp",
+      "clue_width": 392,
+      "clue_height": 424,
+      "map_width": 437,
+      "map_height": 382
+    },
+    {
+      "id": "0256",
+      "source_file": "Screenshot 2026-12-07 101831.png",
+      "clue": "clues/0256.webp",
+      "map": "maps/0256.webp",
+      "clue_width": 366,
+      "clue_height": 419,
+      "map_width": 449,
+      "map_height": 408
+    },
+    {
+      "id": "0257",
+      "source_file": "Screenshot 2026-12-07 101836.png",
+      "clue": "clues/0257.webp",
+      "map": "maps/0257.webp",
+      "clue_width": 411,
+      "clue_height": 427,
+      "map_width": 448,
+      "map_height": 417
+    },
+    {
+      "id": "0258",
+      "source_file": "Screenshot 2026-12-07 101843.png",
+      "clue": "clues/0258.webp",
+      "map": "maps/0258.webp",
+      "clue_width": 436,
+      "clue_height": 363,
+      "map_width": 446,
+      "map_height": 438
+    },
+    {
+      "id": "0259",
+      "source_file": "Screenshot 2026-12-07 101848.png",
+      "clue": "clues/0259.webp",
+      "map": "maps/0259.webp",
+      "clue_width": 368,
+      "clue_height": 424,
+      "map_width": 452,
+      "map_height": 408
+    },
+    {
+      "id": "0260",
+      "source_file": "Screenshot 2026-12-07 101854.png",
+      "clue": "clues/0260.webp",
+      "map": "maps/0260.webp",
+      "clue_width": 375,
+      "clue_height": 427,
+      "map_width": 369,
+      "map_height": 408
+    },
+    {
+      "id": "0261",
+      "source_file": "Screenshot 2026-12-07 101859.png",
+      "clue": "clues/0261.webp",
+      "map": "maps/0261.webp",
+      "clue_width": 381,
+      "clue_height": 425,
+      "map_width": 428,
+      "map_height": 378
+    },
+    {
+      "id": "0262",
+      "source_file": "Screenshot 2026-12-07 101905.png",
+      "clue": "clues/0262.webp",
+      "map": "maps/0262.webp",
+      "clue_width": 372,
+      "clue_height": 424,
+      "map_width": 441,
+      "map_height": 427
+    },
+    {
+      "id": "0263",
+      "source_file": "Screenshot 2026-12-07 101910.png",
+      "clue": "clues/0263.webp",
+      "map": "maps/0263.webp",
+      "clue_width": 383,
+      "clue_height": 424,
+      "map_width": 444,
+      "map_height": 378
+    },
+    {
+      "id": "0264",
+      "source_file": "Screenshot 2026-12-07 101915.png",
+      "clue": "clues/0264.webp",
+      "map": "maps/0264.webp",
+      "clue_width": 375,
+      "clue_height": 438,
+      "map_width": 446,
+      "map_height": 408
+    },
+    {
+      "id": "0265",
+      "source_file": "Screenshot 2026-12-07 101919.png",
+      "clue": "clues/0265.webp",
+      "map": "maps/0265.webp",
+      "clue_width": 455,
+      "clue_height": 477,
+      "map_width": 455,
+      "map_height": 477
+    },
+    {
+      "id": "0266",
+      "source_file": "Screenshot 2026-12-07 102023.png",
+      "clue": "clues/0266.webp",
+      "map": "maps/0266.webp",
+      "clue_width": 381,
+      "clue_height": 424,
+      "map_width": 448,
+      "map_height": 408
+    },
+    {
+      "id": "0267",
+      "source_file": "Screenshot 2026-12-07 102027.png",
+      "clue": "clues/0267.webp",
+      "map": "maps/0267.webp",
+      "clue_width": 375,
+      "clue_height": 432,
+      "map_width": 444,
+      "map_height": 399
+    },
+    {
+      "id": "0268",
+      "source_file": "Screenshot 2026-12-07 102033.png",
+      "clue": "clues/0268.webp",
+      "map": "maps/0268.webp",
+      "clue_width": 381,
+      "clue_height": 428,
+      "map_width": 428,
+      "map_height": 412
+    },
+    {
+      "id": "0269",
+      "source_file": "Screenshot 2026-12-07 102037.png",
+      "clue": "clues/0269.webp",
+      "map": "maps/0269.webp",
+      "clue_width": 392,
+      "clue_height": 432,
+      "map_width": 441,
+      "map_height": 321
+    },
+    {
+      "id": "0270",
+      "source_file": "Screenshot 2026-12-07 102531.png",
+      "clue": "clues/0270.webp",
+      "map": "maps/0270.webp",
+      "clue_width": 388,
+      "clue_height": 438,
+      "map_width": 434,
+      "map_height": 372
+    },
+    {
+      "id": "0271",
+      "source_file": "Screenshot 2026-12-07 102536.png",
+      "clue": "clues/0271.webp",
+      "map": "maps/0271.webp",
+      "clue_width": 372,
+      "clue_height": 438,
+      "map_width": 434,
+      "map_height": 378
+    },
+    {
+      "id": "0272",
+      "source_file": "Screenshot 2026-12-07 102540.png",
+      "clue": "clues/0272.webp",
+      "map": "maps/0272.webp",
+      "clue_width": 387,
+      "clue_height": 432,
+      "map_width": 437,
+      "map_height": 392
+    },
+    {
+      "id": "0273",
+      "source_file": "Screenshot 2026-12-07 102544.png",
+      "clue": "clues/0273.webp",
+      "map": "maps/0273.webp",
+      "clue_width": 382,
+      "clue_height": 447,
+      "map_width": 441,
+      "map_height": 362
+    },
+    {
+      "id": "0274",
+      "source_file": "Screenshot 2026-12-07 102549.png",
+      "clue": "clues/0274.webp",
+      "map": "maps/0274.webp",
+      "clue_width": 382,
+      "clue_height": 419,
+      "map_width": 449,
+      "map_height": 417
+    },
+    {
+      "id": "0275",
+      "source_file": "Screenshot 2026-12-07 102553.png",
+      "clue": "clues/0275.webp",
+      "map": "maps/0275.webp",
+      "clue_width": 389,
+      "clue_height": 425,
+      "map_width": 449,
+      "map_height": 408
+    },
+    {
+      "id": "0276",
+      "source_file": "Screenshot 2026-12-07 102559.png",
+      "clue": "clues/0276.webp",
+      "map": "maps/0276.webp",
+      "clue_width": 372,
+      "clue_height": 432,
+      "map_width": 452,
+      "map_height": 372
+    },
+    {
+      "id": "0277",
+      "source_file": "Screenshot 2026-12-07 102604.png",
+      "clue": "clues/0277.webp",
+      "map": "maps/0277.webp",
+      "clue_width": 375,
+      "clue_height": 438,
+      "map_width": 444,
+      "map_height": 346
+    },
+    {
+      "id": "0278",
+      "source_file": "Screenshot 2026-12-07 102609.png",
+      "clue": "clues/0278.webp",
+      "map": "maps/0278.webp",
+      "clue_width": 404,
+      "clue_height": 423,
+      "map_width": 449,
+      "map_height": 418
+    },
+    {
+      "id": "0279",
+      "source_file": "Screenshot 2026-12-07 102615.png",
+      "clue": "clues/0279.webp",
+      "map": "maps/0279.webp",
+      "clue_width": 409,
+      "clue_height": 436,
+      "map_width": 449,
+      "map_height": 404
+    },
+    {
+      "id": "0280",
+      "source_file": "Screenshot 2026-12-07 102620.png",
+      "clue": "clues/0280.webp",
+      "map": "maps/0280.webp",
+      "clue_width": 381,
+      "clue_height": 427,
+      "map_width": 449,
+      "map_height": 399
+    },
+    {
+      "id": "0281",
+      "source_file": "Screenshot 2026-12-07 102624.png",
+      "clue": "clues/0281.webp",
+      "map": "maps/0281.webp",
+      "clue_width": 387,
+      "clue_height": 438,
+      "map_width": 448,
+      "map_height": 373
+    },
+    {
+      "id": "0282",
+      "source_file": "Screenshot 2026-12-07 102632.png",
+      "clue": "clues/0282.webp",
+      "map": "maps/0282.webp",
+      "clue_width": 381,
+      "clue_height": 424,
+      "map_width": 441,
+      "map_height": 372
+    },
+    {
+      "id": "0283",
+      "source_file": "Screenshot 2026-12-07 102636.png",
+      "clue": "clues/0283.webp",
+      "map": "maps/0283.webp",
+      "clue_width": 388,
+      "clue_height": 427,
+      "map_width": 433,
+      "map_height": 432
+    },
+    {
+      "id": "0284",
+      "source_file": "Screenshot 2026-12-07 102642.png",
+      "clue": "clues/0284.webp",
+      "map": "maps/0284.webp",
+      "clue_width": 388,
+      "clue_height": 427,
+      "map_width": 448,
+      "map_height": 393
+    },
+    {
+      "id": "0285",
+      "source_file": "Screenshot 2026-12-07 102648.png",
+      "clue": "clues/0285.webp",
+      "map": "maps/0285.webp",
+      "clue_width": 383,
+      "clue_height": 438,
+      "map_width": 448,
+      "map_height": 386
+    },
+    {
+      "id": "0286",
+      "source_file": "Screenshot 2026-12-07 102657.png",
+      "clue": "clues/0286.webp",
+      "map": "maps/0286.webp",
+      "clue_width": 391,
+      "clue_height": 428,
+      "map_width": 441,
+      "map_height": 427
+    },
+    {
+      "id": "0287",
+      "source_file": "Screenshot 2026-12-07 102703.png",
+      "clue": "clues/0287.webp",
+      "map": "maps/0287.webp",
+      "clue_width": 381,
+      "clue_height": 432,
+      "map_width": 449,
+      "map_height": 408
+    },
+    {
+      "id": "0288",
+      "source_file": "Screenshot 2026-12-07 102708.png",
+      "clue": "clues/0288.webp",
+      "map": "maps/0288.webp",
+      "clue_width": 366,
+      "clue_height": 418,
+      "map_width": 434,
+      "map_height": 417
+    },
+    {
+      "id": "0289",
+      "source_file": "Screenshot 2026-12-07 102712.png",
+      "clue": "clues/0289.webp",
+      "map": "maps/0289.webp",
+      "clue_width": 392,
+      "clue_height": 432,
+      "map_width": 453,
+      "map_height": 372
+    },
+    {
+      "id": "0290",
+      "source_file": "Screenshot 2026-12-07 102718.png",
+      "clue": "clues/0290.webp",
+      "map": "maps/0290.webp",
+      "clue_width": 400,
+      "clue_height": 425,
+      "map_width": 444,
+      "map_height": 378
+    },
+    {
+      "id": "0291",
+      "source_file": "Screenshot 2026-12-07 102722.png",
+      "clue": "clues/0291.webp",
+      "map": "maps/0291.webp",
+      "clue_width": 389,
+      "clue_height": 438,
+      "map_width": 452,
+      "map_height": 372
+    },
+    {
+      "id": "0292",
+      "source_file": "Screenshot 2026-12-07 102726.png",
+      "clue": "clues/0292.webp",
+      "map": "maps/0292.webp",
+      "clue_width": 375,
+      "clue_height": 433,
+      "map_width": 452,
+      "map_height": 418
+    },
+    {
+      "id": "0293",
+      "source_file": "Screenshot 2026-12-07 102731.png",
+      "clue": "clues/0293.webp",
+      "map": "maps/0293.webp",
+      "clue_width": 387,
+      "clue_height": 443,
+      "map_width": 411,
+      "map_height": 434
+    },
+    {
+      "id": "0294",
+      "source_file": "Screenshot 2026-12-07 102822.png",
+      "clue": "clues/0294.webp",
+      "map": "maps/0294.webp",
+      "clue_width": 377,
+      "clue_height": 445,
+      "map_width": 452,
+      "map_height": 438
+    },
+    {
+      "id": "0295",
+      "source_file": "Screenshot 2026-12-07 102827.png",
+      "clue": "clues/0295.webp",
+      "map": "maps/0295.webp",
+      "clue_width": 383,
+      "clue_height": 446,
+      "map_width": 452,
+      "map_height": 357
+    },
+    {
+      "id": "0296",
+      "source_file": "Screenshot 2026-12-07 102831.png",
+      "clue": "clues/0296.webp",
+      "map": "maps/0296.webp",
+      "clue_width": 387,
+      "clue_height": 446,
+      "map_width": 452,
+      "map_height": 279
+    },
+    {
+      "id": "0297",
+      "source_file": "Screenshot 2026-12-07 102836.png",
+      "clue": "clues/0297.webp",
+      "map": "maps/0297.webp",
+      "clue_width": 382,
+      "clue_height": 446,
+      "map_width": 452,
+      "map_height": 277
+    },
+    {
+      "id": "0298",
+      "source_file": "Screenshot 2026-12-07 102841.png",
+      "clue": "clues/0298.webp",
+      "map": "maps/0298.webp",
+      "clue_width": 380,
+      "clue_height": 446,
+      "map_width": 452,
+      "map_height": 430
+    },
+    {
+      "id": "0299",
+      "source_file": "Screenshot 2026-12-07 102846.png",
+      "clue": "clues/0299.webp",
+      "map": "maps/0299.webp",
+      "clue_width": 375,
+      "clue_height": 438,
+      "map_width": 449,
+      "map_height": 433
+    },
+    {
+      "id": "0300",
+      "source_file": "Screenshot 2026-12-07 102850.png",
+      "clue": "clues/0300.webp",
+      "map": "maps/0300.webp",
+      "clue_width": 376,
+      "clue_height": 446,
+      "map_width": 453,
+      "map_height": 400
+    },
+    {
+      "id": "0301",
+      "source_file": "Screenshot 2026-12-07 102855.png",
+      "clue": "clues/0301.webp",
+      "map": "maps/0301.webp",
+      "clue_width": 379,
+      "clue_height": 446,
+      "map_width": 453,
+      "map_height": 403
+    },
+    {
+      "id": "0302",
+      "source_file": "Screenshot 2026-12-07 102903.png",
+      "clue": "clues/0302.webp",
+      "map": "maps/0302.webp",
+      "clue_width": 390,
+      "clue_height": 446,
+      "map_width": 447,
+      "map_height": 446
+    },
+    {
+      "id": "0303",
+      "source_file": "Screenshot 2026-12-07 102908.png",
+      "clue": "clues/0303.webp",
+      "map": "maps/0303.webp",
+      "clue_width": 372,
+      "clue_height": 432,
+      "map_width": 436,
+      "map_height": 375
+    },
+    {
+      "id": "0304",
+      "source_file": "Screenshot 2026-12-07 102913.png",
+      "clue": "clues/0304.webp",
+      "map": "maps/0304.webp",
+      "clue_width": 385,
+      "clue_height": 445,
+      "map_width": 404,
+      "map_height": 445
+    },
+    {
+      "id": "0305",
+      "source_file": "Screenshot 2026-12-07 102917.png",
+      "clue": "clues/0305.webp",
+      "map": "maps/0305.webp",
+      "clue_width": 403,
+      "clue_height": 425,
+      "map_width": 420,
+      "map_height": 432
+    },
+    {
+      "id": "0306",
+      "source_file": "Screenshot 2026-12-07 102923.png",
+      "clue": "clues/0306.webp",
+      "map": "maps/0306.webp",
+      "clue_width": 379,
+      "clue_height": 446,
+      "map_width": 452,
+      "map_height": 256
+    },
+    {
+      "id": "0307",
+      "source_file": "Screenshot 2026-12-07 102927.png",
+      "clue": "clues/0307.webp",
+      "map": "maps/0307.webp",
+      "clue_width": 389,
+      "clue_height": 446,
+      "map_width": 452,
+      "map_height": 342
+    },
+    {
+      "id": "0308",
+      "source_file": "Screenshot 2026-12-07 102931.png",
+      "clue": "clues/0308.webp",
+      "map": "maps/0308.webp",
+      "clue_width": 383,
+      "clue_height": 445,
+      "map_width": 453,
+      "map_height": 288
+    },
+    {
+      "id": "0309",
+      "source_file": "Screenshot 2026-12-07 102937.png",
+      "clue": "clues/0309.webp",
+      "map": "maps/0309.webp",
+      "clue_width": 385,
+      "clue_height": 445,
+      "map_width": 452,
+      "map_height": 256
+    },
+    {
+      "id": "0310",
+      "source_file": "Screenshot 2026-12-07 102943.png",
+      "clue": "clues/0310.webp",
+      "map": "maps/0310.webp",
+      "clue_width": 381,
+      "clue_height": 445,
+      "map_width": 446,
+      "map_height": 417
+    },
+    {
+      "id": "0311",
+      "source_file": "Screenshot 2026-12-07 102948.png",
+      "clue": "clues/0311.webp",
+      "map": "maps/0311.webp",
+      "clue_width": 388,
+      "clue_height": 445,
+      "map_width": 452,
+      "map_height": 396
+    },
+    {
+      "id": "0312",
+      "source_file": "Screenshot 2026-12-07 102952.png",
+      "clue": "clues/0312.webp",
+      "map": "maps/0312.webp",
+      "clue_width": 378,
+      "clue_height": 446,
+      "map_width": 452,
+      "map_height": 421
+    },
+    {
+      "id": "0313",
+      "source_file": "Screenshot 2026-12-07 102956.png",
+      "clue": "clues/0313.webp",
+      "map": "maps/0313.webp",
+      "clue_width": 381,
+      "clue_height": 445,
+      "map_width": 452,
+      "map_height": 446
+    },
+    {
+      "id": "0314",
+      "source_file": "Screenshot 2026-12-07 103003.png",
+      "clue": "clues/0314.webp",
+      "map": "maps/0314.webp",
+      "clue_width": 383,
+      "clue_height": 446,
+      "map_width": 452,
+      "map_height": 393
+    },
+    {
+      "id": "0315",
+      "source_file": "Screenshot 2026-12-07 103007.png",
+      "clue": "clues/0315.webp",
+      "map": "maps/0315.webp",
+      "clue_width": 401,
+      "clue_height": 428,
+      "map_width": 446,
+      "map_height": 402
+    },
+    {
+      "id": "0316",
+      "source_file": "Screenshot 2026-12-07 103012.png",
+      "clue": "clues/0316.webp",
+      "map": "maps/0316.webp",
+      "clue_width": 382,
+      "clue_height": 446,
+      "map_width": 449,
+      "map_height": 372
+    }
+  ]
+}
